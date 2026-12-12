@@ -89,6 +89,36 @@
       "md5": "1aab530b9f87769f240614fa3d54aed8",
       "kind": "video",
       "tags": ["推荐", "动态壁纸", "1080p"]
+    },
+    {
+      "id": "chuzhou-xueyuan-dushi",
+      "title": "昼夜交替的学园都市",
+      "description": "昼夜交替的学园都市 4K 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/chuzhou-xueyuan-dushi.jpg",
+      "preview": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/previews/chuzhou-xueyuan-dushi.mp4",
+      "download": "https://github.com/Gorden-86/Dimensional-Radio-wallpaper/releases/download/wallpaper-assets/chuzhou-xueyuan-dushi-4k.mp4",
+      "resolution": "3840x2160",
+      "size": 1126601940,
+      "md5": "2c11adf557981a26ca5137e592654dab",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "4K"]
+    },
+    {
+      "id": "murasame",
+      "title": "丛雨",
+      "description": "丛雨 2K 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/murasame.jpg",
+      "preview": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/previews/murasame.mp4",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/murasame.mp4",
+      "resolution": "2560x1440",
+      "size": 97197309,
+      "md5": "bce5b9b75feb7deec4b1be56462cdbf6",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "2K"]
     }
   ]
 }
