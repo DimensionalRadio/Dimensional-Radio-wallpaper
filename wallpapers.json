@@ -14,6 +14,36 @@
       "md5": "ce07defe20628a05188709140d58654b",
       "kind": "video",
       "tags": ["推荐", "动态壁纸", "1080p"]
+    },
+    {
+      "id": "miku-player",
+      "title": "Miku player",
+      "description": "Miku player 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-player.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/miku-player.mp4",
+      "resolution": "1920x1080",
+      "size": 5270923,
+      "md5": "1817a7bb97ff0726c3f675af2b5b8547",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "1080p"]
+    },
+    {
+      "id": "elysia-4k",
+      "title": "爱莉希雅",
+      "description": "爱莉希雅 4K 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/elysia-4k.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/elysia-4k.mp4",
+      "resolution": "3840x2160",
+      "size": 71656765,
+      "md5": "53143ac83f8056c648e92bb02c4639d4",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "4K"]
     }
   ]
 }
