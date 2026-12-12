@@ -44,6 +44,51 @@
       "md5": "53143ac83f8056c648e92bb02c4639d4",
       "kind": "video",
       "tags": ["推荐", "动态壁纸", "4K"]
+    },
+    {
+      "id": "haibian-baiyu",
+      "title": "海边白羽",
+      "description": "海边白羽 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/haibian-baiyu.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/haibian-baiyu.mp4",
+      "resolution": "3632x2560",
+      "size": 30247200,
+      "md5": "81360a39381d8b541f61632d90cd7f31",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "4K"]
+    },
+    {
+      "id": "honkai3-2-0",
+      "title": "崩坏3 2.0壁纸",
+      "description": "崩坏3 2.0 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-2-0.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/honkai3-2-0.mp4",
+      "resolution": "2200x1080",
+      "size": 34611906,
+      "md5": "26549e9c68711583aa335fbb5311c8bc",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "1080p"]
+    },
+    {
+      "id": "honkai3-9th",
+      "title": "崩坏3 九周年",
+      "description": "崩坏3 九周年 动态壁纸",
+      "author": "Gorden",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-9th.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/honkai3-9th.mp4",
+      "resolution": "2200x1080",
+      "size": 28353976,
+      "md5": "1aab530b9f87769f240614fa3d54aed8",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "1080p"]
     }
   ]
 }
