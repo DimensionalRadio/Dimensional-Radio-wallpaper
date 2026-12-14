@@ -1,0 +1,74 @@
+name: 投稿壁纸
+description: 向次元电台在线壁纸仓库投稿视频或静态壁纸
+title: "[投稿] "
+labels: ["wallpaper-submission"]
+body:
+  - type: input
+    id: wallpaper_title
+    attributes:
+      label: 壁纸名称
+      placeholder: 例如：星海夜巡
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 资源类型
+      options:
+        - video
+        - image
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: download
+    attributes:
+      label: 下载链接
+      description: 支持 QQ 闪传（qfile.qq.com）、QQ 邮箱分享或 HTTP/HTTPS 直链
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: 署名 / 作者
+      placeholder: 你的昵称或原作者署名
+
+  - type: input
+    id: resolution
+    attributes:
+      label: 分辨率
+      placeholder: 例如：3840x2160
+
+  - type: input
+    id: tags
+    attributes:
+      label: 标签（逗号分隔）
+      placeholder: 例如：4K, 经典
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 简介
+      placeholder: 简单描述画面内容或循环效果
+
+  - type: input
+    id: cover
+    attributes:
+      label: 预览图链接（选填）
+      placeholder: https://...
+
+  - type: input
+    id: md5
+    attributes:
+      label: 文件 MD5（32 位小写，视频建议填写）
+      placeholder: 可通过客户端投稿窗口「选本地文件计算」自动生成
+
+  - type: input
+    id: size
+    attributes:
+      label: 文件大小（字节）
+      placeholder: 例如：125829120
