@@ -100,6 +100,8 @@ web-sdk/
   }, // 宿主已从专辑封面提取主色/次色/第三色及自适应文字色，直接读取即可，无需自行计算封面像素；无封面时为默认占位
   playbackState: 1, // 0 停止，1 播放中，2 暂停
   playing: true,
+  canSeek: true,         // 当前播放器是否支持拖动/跳转进度
+  canSeekBackward: true, // 当前播放器是否支持向回跳转（如 QQ 音乐部分版本不支持）
   position: 42.318,   // 浮点秒（毫秒级精度）
   duration: 215.640,  // 浮点秒
   positionMs: 42318,  // 毫秒
@@ -117,7 +119,7 @@ web-sdk/
 dradio.playback.playPause();
 dradio.playback.previous();
 dradio.playback.next();
-dradio.playback.seek(88.5); // 跳转到指定秒数
+dradio.playback.seek(88.5); // 跳转到指定秒数（宿主会自动按 canSeek / canSeekBackward 拦截不支持的跳转）
 ```
 
 ### 精准进度 `getPosition()`

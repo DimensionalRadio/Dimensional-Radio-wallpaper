@@ -20,6 +20,8 @@ interface DradioMediaSnapshot {
   };
   playbackState: 0 | 1 | 2;
   playing: boolean;
+  canSeek: boolean;
+  canSeekBackward: boolean;
   position: number;
   duration: number;
   positionMs: number;
