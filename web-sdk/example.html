@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>次元电台网页壁纸示例</title>
+  <style>
+    :root {
+      --accent: #7dd3fc;
+      --accent-soft: rgba(125, 211, 252, 0.24);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #070a12;
+      color: #f4f7ff;
+      font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .glow {
+      position: fixed;
+      inset: -20%;
+      background:
+        radial-gradient(circle at 30% 35%, var(--accent-soft), transparent 42%),
+        radial-gradient(circle at 75% 70%, rgba(91, 75, 255, 0.22), transparent 46%);
+      filter: blur(30px);
+      transition: background 0.6s ease;
+    }
+
+    .stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4vh;
+      padding: 6vh 6vw 16vh;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 5vw;
+      max-width: 86vw;
+    }
+
+    .cover {
+      position: relative;
+      width: min(38vh, 38vw);
+      height: min(38vh, 38vw);
+      border-radius: 2.2vh;
+      overflow: hidden;
+      background: linear-gradient(145deg, var(--accent), #1b2340 70%);
+      box-shadow: 0 3vh 8vh rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+      flex: none;
+    }
+
+    .cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .cover.has-art img { display: block; }
+    .cover.has-art .fallback { display: none; }
+
+    .fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: min(3.6vh, 3.6vw);
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: rgba(7, 10, 18, 0.72);
+    }
+
+    .meta {
+      min-width: 0;
+      max-width: 48vw;
+    }
+
+    .eyebrow {
+      font-size: 1.5vh;
+      letter-spacing: 0.32em;
+      color: var(--accent);
+      margin-bottom: 2vh;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0 0 1.4vh;
+      font-size: min(6vh, 6vw);
+      line-height: 1.12;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .artist {
+      margin: 0 0 3vh;
+      font-size: min(2.4vh, 2.4vw);
+      color: rgba(244, 247, 255, 0.68);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 1vh;
+      padding: 1vh 1.8vh;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: min(1.8vh, 1.8vw);
+      color: rgba(244, 247, 255, 0.72);
+    }
+
+    .dot {
+      width: 0.9vh;
+      height: 0.9vh;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .pill.on .dot {
+      background: var(--accent);
+      box-shadow: 0 0 1.4vh var(--accent);
+    }
+
+    .pill.on { color: var(--accent); }
+
+    .bars {
+      position: fixed;
+      left: 5vw;
+      right: 5vw;
+      bottom: 5vh;
+      width: 90vw;
+      height: 10vh;
+      opacity: 0.9;
+    }
+
+    .paused .bars { opacity: 0.35; }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="stage">
+    <div class="card">
+      <div class="cover" id="coverBox">
+        <div class="fallback">D-RADIO</div>
+        <img id="cover" alt="">
+      </div>
+      <div class="meta">
+        <div class="eyebrow">DIMENSIONAL RADIO</div>
+        <h1 id="title">等待播放</h1>
+        <div class="artist" id="artist">次元电台网页壁纸示例</div>
+        <div class="pill" id="lightPill">
+          <span class="dot"></span>
+          <span id="lightText">灯光未接管</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <canvas class="bars" id="bars" width="1280" height="220"></canvas>
+
+  <script>
+    (() => {
+      const dradio = window.dradio;
+      const title = document.getElementById('title');
+      const artist = document.getElementById('artist');
+      const coverBox = document.getElementById('coverBox');
+      const coverImg = document.getElementById('cover');
+      const lightPill = document.getElementById('lightPill');
+      const lightText = document.getElementById('lightText');
+      const bars = document.getElementById('bars');
+      const barsCtx = bars.getContext('2d');
+
+      if (!dradio) {
+        title.textContent = '请在次元电台中打开';
+        artist.textContent = '此页面需要宿主注入的 window.dradio';
+        return;
+      }
+
+      const BAND_COUNT = 64;
+      const FX_WIDTH = 64;
+      const FX_HEIGHT = 16;
+      let accent = [125, 211, 252];
+      let currentArtwork = '';
+      let coverReady = false;
+      let levels = new Array(BAND_COUNT).fill(0);
+      let lastAudioAt = 0;
+
+      const coverCanvas = document.createElement('canvas');
+      coverCanvas.width = 48;
+      coverCanvas.height = 48;
+      const coverCtx = coverCanvas.getContext('2d', { willReadFrequently: true });
+
+      const fxCanvas = document.createElement('canvas');
+      fxCanvas.width = FX_WIDTH;
+      fxCanvas.height = FX_HEIGHT;
+      const fxCtx = fxCanvas.getContext('2d', { willReadFrequently: true });
+
+      const clampByte = (value) => Math.max(0, Math.min(255, Math.round(Number(value) || 0)));
+      const parseColor = (value) => {
+        if (Array.isArray(value) && value.length >= 3)
+          return [clampByte(value[0]), clampByte(value[1]), clampByte(value[2])];
+        if (typeof value === 'string') {
+          const text = value.trim();
+          if (text.startsWith('#')) {
+            const hex = text.slice(1);
+            if (hex.length === 6) {
+              const n = parseInt(hex, 16);
+              return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+            }
+          }
+          const parts = text.split(/\s+/).map(Number);
+          if (parts.length >= 3 && parts.every(Number.isFinite)) {
+            const scale = Math.max(parts[0], parts[1], parts[2]) > 1.0001 ? 255 : 1;
+            return [
+              clampByte(parts[0] / scale * 255),
+              clampByte(parts[1] / scale * 255),
+              clampByte(parts[2] / scale * 255)
+            ];
+          }
+        }
+        return null;
+      };
+
+      const applyAccent = (color) => {
+        if (!color) return;
+        accent = color;
+        const hex = '#' + accent.map((v) => v.toString(16).padStart(2, '0')).join('');
+        document.documentElement.style.setProperty('--accent', hex);
+        document.documentElement.style.setProperty('--accent-soft', `rgba(${accent.join(',')}, 0.24)`);
+      };
+
+      const encodeCanvas = (canvas, context) => {
+        const width = canvas.width;
+        const height = canvas.height;
+        const rgba = context.getImageData(0, 0, width, height).data;
+        const rgb = new Uint8Array(width * height * 3);
+        for (let read = 0, write = 0; read < rgba.length; read += 4) {
+          rgb[write++] = rgba[read];
+          rgb[write++] = rgba[read + 1];
+          rgb[write++] = rgba[read + 2];
+        }
+        let encoded = '';
+        for (let offset = 0; offset < rgb.length; offset += 0x8000)
+          encoded += String.fromCharCode.apply(null, rgb.subarray(offset, offset + 0x8000));
+        dradio.lighting.setImageData(encoded, width, height);
+      };
+
+      const pushStaticLight = () => {
+        if (!dradio.lighting.isAvailable()) return;
+        if (coverReady) encodeCanvas(coverCanvas, coverCtx);
+        else dradio.lighting.setColor(accent);
+      };
+
+      const pushSpectrumLight = () => {
+        if (!dradio.lighting.isAvailable()) return;
+        const r = accent[0], g = accent[1], b = accent[2];
+        fxCtx.fillStyle = 'rgb(4, 6, 12)';
+        fxCtx.fillRect(0, 0, FX_WIDTH, FX_HEIGHT);
+        const barWidth = FX_WIDTH / BAND_COUNT;
+        for (let i = 0; i < BAND_COUNT; i++) {
+          const level = Math.max(0, Math.min(1, levels[i]));
+          const height = Math.max(1, Math.round(level * (FX_HEIGHT - 1)));
+          const bright = 0.35 + level * 0.65;
+          fxCtx.fillStyle = `rgb(${Math.round(r * bright)}, ${Math.round(g * bright)}, ${Math.round(b * bright)})`;
+          fxCtx.fillRect(Math.floor(i * barWidth), FX_HEIGHT - height, Math.ceil(barWidth), height);
+        }
+        encodeCanvas(fxCanvas, fxCtx);
+      };
+
+      const drawBars = () => {
+        barsCtx.clearRect(0, 0, bars.width, bars.height);
+        const gap = 6;
+        const barWidth = (bars.width - gap * (BAND_COUNT - 1)) / BAND_COUNT;
+        const gradient = barsCtx.createLinearGradient(0, bars.height, 0, 0);
+        gradient.addColorStop(0, `rgba(${accent.join(',')}, 0.35)`);
+        gradient.addColorStop(1, `rgba(${accent.join(',')}, 0.95)`);
+        barsCtx.fillStyle = gradient;
+        for (let i = 0; i < BAND_COUNT; i++) {
+          const level = Math.max(0, Math.min(1, levels[i]));
+          const height = Math.max(3, level * bars.height);
+          const x = i * (barWidth + gap);
+          const y = bars.height - height;
+          barsCtx.beginPath();
+          barsCtx.roundRect(x, y, barWidth, height, Math.min(barWidth / 2, 4));
+          barsCtx.fill();
+        }
+      };
+
+      const updateLightingBadge = (available) => {
+        lightPill.classList.toggle('on', available);
+        lightText.textContent = available ? '灯光已接管' : '灯光未接管';
+        if (available) pushStaticLight();
+      };
+
+      const renderMedia = (media) => {
+        title.textContent = media.title || '等待播放';
+        artist.textContent = media.artist
+          ? (media.album ? `${media.artist} · ${media.album}` : media.artist)
+          : '次元电台网页壁纸示例';
+
+        const primaryHex = media.colors && media.colors.primary;
+        if (!hasCustomSchemeColor && primaryHex && primaryHex.toLowerCase() !== '#000000') {
+          applyAccent(parseColor(primaryHex));
+        }
+
+        if (media.artwork && media.artwork !== currentArtwork) {
+          currentArtwork = media.artwork;
+          coverImg.src = media.artwork;
+        } else if (!media.artwork && currentArtwork) {
+          currentArtwork = '';
+          coverImg.removeAttribute('src');
+          coverBox.classList.remove('has-art');
+          coverReady = false;
+          pushStaticLight();
+        }
+      };
+
+      coverImg.addEventListener('load', () => {
+        coverBox.classList.add('has-art');
+        if (!coverCtx) return;
+        const size = Math.min(coverImg.naturalWidth, coverImg.naturalHeight);
+        const sx = (coverImg.naturalWidth - size) / 2;
+        const sy = (coverImg.naturalHeight - size) / 2;
+        coverCtx.drawImage(coverImg, sx, sy, size, size, 0, 0, coverCanvas.width, coverCanvas.height);
+        coverReady = true;
+        pushStaticLight();
+      });
+
+      coverImg.addEventListener('error', () => {
+        coverBox.classList.remove('has-art');
+        coverReady = false;
+        pushStaticLight();
+      });
+
+      let hasCustomSchemeColor = false;
+      dradio.ready(() => {
+        const initial = dradio.getProperties();
+        if (initial && initial.schemecolor) {
+          hasCustomSchemeColor = true;
+          applyAccent(parseColor(initial.schemecolor));
+        }
+
+        dradio.onProperties((properties) => {
+          if (properties && Object.prototype.hasOwnProperty.call(properties, 'schemecolor')) {
+            hasCustomSchemeColor = Boolean(properties.schemecolor);
+            if (hasCustomSchemeColor) applyAccent(parseColor(properties.schemecolor));
+          }
+        });
+
+        dradio.onMedia(renderMedia);
+
+        dradio.onPaused((paused) => {
+          document.body.classList.toggle('paused', paused);
+          if (paused) pushStaticLight();
+        });
+
+        dradio.onAudio((data) => {
+          for (let i = 0; i < BAND_COUNT; i++) levels[i] = Number(data[i]) || 0;
+          lastAudioAt = performance.now();
+          drawBars();
+          pushSpectrumLight();
+        });
+
+        dradio.lighting.onAvailability(updateLightingBadge);
+
+        const tick = (now) => {
+          if (now - lastAudioAt > 140) {
+            let changed = false;
+            for (let i = 0; i < BAND_COUNT; i++) {
+              const next = levels[i] * 0.9;
+              if (levels[i] > 0.002) changed = true;
+              levels[i] = next < 0.002 ? 0 : next;
+            }
+            if (changed) drawBars();
+          }
+          requestAnimationFrame(tick);
+        };
+        drawBars();
+        requestAnimationFrame(tick);
+      });
+    })();
+  </script>
+</body>
+</html>

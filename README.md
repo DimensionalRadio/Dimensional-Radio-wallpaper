@@ -2,6 +2,10 @@
 
 [次元电台（Dimensional Radio）](https://github.com/Gorden-86/DimensionalRadio) 的在线壁纸索引仓库。客户端「壁纸中心」通过本仓库的 `wallpapers.json` 拉取社区与精选壁纸清单。
 
+## 制作网页壁纸
+
+次元电台内置网页壁纸引擎，宿主会在页面脚本运行前自动注入 `window.dradio`，提供属性双向同步、媒体信息与封面主色、音频频谱、暂停状态和外设 RGB 灯光接口。客户端壁纸中心已内置官方示例「次元电台 · 专辑律动台」，完整接口说明、可选辅助脚本与单文件示例见 [网页壁纸制作指南](./web-sdk/README.md)。
+
 ## 如何投稿壁纸
 
 ### 方式一：客户端内一键投稿（推荐）
@@ -31,7 +35,7 @@
 | --- | --- | --- | --- |
 | `id` | `string` | 是 | 唯一标识（如 `honkai3-part2-4k`） |
 | `title` | `string` | 是 | 壁纸展示名称 |
-| `kind` | `string` | 是 | 资源类型：`video`（视频）或 `image`（图片） |
+| `kind` | `string` | 是 | 资源类型：`video`（视频）、`image`（图片）或 `web`（网页） |
 | `download` | `string` | 是 | 下载地址（支持直链、QQ 闪传、QQ 邮箱分享） |
 | `description` | `string` | 否 | 简短介绍 |
 | `author` | `string` | 否 | 制作 / 投稿者署名 |
