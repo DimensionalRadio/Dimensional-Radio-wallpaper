@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "genshin-ayaka",
+      "title": "原神神里绫华",
+      "description": "原神神里绫华",
+      "author": "",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-ayaka.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-ayaka.mp4",
+      "resolution": "3000x1688",
+      "size": 39075190,
+      "md5": "78256e3ea5fea92e1e68d8dbda8dafe2",
+      "kind": "video",
+      "tags": [
+        "2K"
+      ]
+    },
+    {
       "id": "kanade-music",
       "title": "立华奏音乐版",
       "description": "立华奏 音乐版",
