@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "kongmen-cang",
+      "title": "空门苍",
+      "description": "空门苍 4K 动态壁纸",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang.jpg",
+      "preview": "",
+      "download": "https://github.com/Gorden-86/Dimensional-Radio-wallpaper/releases/download/wallpaper-assets/kongmen-cang-4k.mp4",
+      "resolution": "3840x2160",
+      "size": 206477410,
+      "md5": "aaa2fb224ab7e0d5103e6405a9e5270c",
+      "kind": "video",
+      "tags": ["推荐", "动态壁纸", "4K"]
+    },
+    {
       "id": "youli-naixu-xinggui",
       "title": "友利奈绪星轨",
       "description": "友利奈绪 星轨动态壁纸",
