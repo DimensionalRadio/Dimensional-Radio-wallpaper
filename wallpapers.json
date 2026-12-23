@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "lycoris-recoil",
+      "title": "Lycoris Recoil",
+      "description": "千束和泷奈的立牌会跟着晃。背景可以跟专辑颜色走，壁纸暂停时动画也会停。",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/lycoris-recoil.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/lycoris-recoil.drweb",
+      "resolution": "自适应",
+      "size": 205095,
+      "md5": "f25c64ed1539ab040c183fa0f290be81",
+      "kind": "web",
+      "tags": [
+        "网页"
+      ]
+    },
+    {
       "id": "genshin-ayaka",
       "title": "原神神里绫华",
       "description": "",
