@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "genshin-faruzan",
+      "title": "原神珐露珊",
+      "description": "",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-faruzan.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/genshin-faruzan.drweb",
+      "resolution": "自适应",
+      "size": 5776401,
+      "md5": "145ff91057e4a46c10d72069d25e34fc",
+      "kind": "web",
+      "tags": [
+        "网页"
+      ]
+    },
+    {
+      "id": "nikke-sakura",
+      "title": "Nikke Sakura Bloom in Summer",
+      "description": "",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/nikke-sakura.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/nikke-sakura.drweb",
+      "resolution": "自适应",
+      "size": 5118392,
+      "md5": "5334f1d51853f6d4d826d8b2225308eb",
+      "kind": "web",
+      "tags": [
+        "网页"
+      ]
+    },
+    {
       "id": "hsr-dawn",
       "title": "崩坏：星穹铁道 在黎明升起时坠落",
       "description": "",
