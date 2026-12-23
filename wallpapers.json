@@ -1,225 +1,21 @@
 {
   "items": [
     {
-      "id": "roxy",
-      "title": "洛琪希",
+      "id": "wuwa-jinhsi",
+      "title": "鸣潮今汐",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/roxy.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-jinhsi.jpg",
       "preview": "",
-      "download": "https://qfile.qq.com/q/hE0qJ1Ku2I",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/wuwa-jinhsi.mp4",
       "resolution": "3840x2160",
-      "size": 195658341,
-      "md5": "53e8ce3fdf2ca99eb554939a5ad655d1",
-      "kind": "video",
-      "tags": [
-        "4K"
-      ]
-    },
-    {
-      "id": "genshin-nilou-burst",
-      "title": "原神妮露·元素爆发",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-nilou-burst.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-nilou-burst.mp4",
-      "resolution": "7460x3200",
-      "size": 95009015,
-      "md5": "c07d315b93626949fe1d7395a0f0e204",
-      "kind": "video",
-      "tags": [
-        "4K"
-      ]
-    },
-    {
-      "id": "miku-player",
-      "title": "Miku player",
-      "description": "",
-      "author": "",
-      "date": "2026-12-12",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-player.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/miku-player.mp4",
-      "resolution": "1920x1080",
-      "size": 5270923,
-      "md5": "1817a7bb97ff0726c3f675af2b5b8547",
-      "kind": "video",
-      "tags": [
-        "1080p"
-      ]
-    },
-    {
-      "id": "genshin-faruzan",
-      "title": "原神珐露珊",
-      "description": "",
-      "author": "次元电台",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-faruzan.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/genshin-faruzan.drweb",
-      "resolution": "自适应",
-      "size": 5776401,
-      "md5": "145ff91057e4a46c10d72069d25e34fc",
-      "kind": "web",
-      "tags": [
-        "网页"
-      ]
-    },
-    {
-      "id": "hsr-robin",
-      "title": "崩坏：星穹铁道 知更鸟",
-      "description": "",
-      "author": "",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/hsr-robin.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/hsr-robin.mp4",
-      "resolution": "3840x2160",
-      "size": 50710450,
-      "md5": "ff94758fa4083482e97e4ef4e965b4a7",
-      "kind": "video",
-      "tags": [
-        "4K"
-      ]
-    },
-    {
-      "id": "lycoris-recoil",
-      "title": "Lycoris Recoil",
-      "description": "千束和泷奈的立牌会跟着晃。背景可以跟专辑颜色走，壁纸暂停时动画也会停。",
-      "author": "次元电台",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/lycoris-recoil.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/lycoris-recoil.drweb",
-      "resolution": "自适应",
-      "size": 205095,
-      "md5": "f25c64ed1539ab040c183fa0f290be81",
-      "kind": "web",
-      "tags": [
-        "网页"
-      ]
-    },
-    {
-      "id": "luotianyi-autumn",
-      "title": "洛天依唱片机·秋季",
-      "description": "",
-      "author": "",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/luotianyi-autumn.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/luotianyi-autumn.mp4",
-      "resolution": "3840x2160",
-      "size": 39732728,
-      "md5": "989247d479975ea2441b0e7682bf05d4",
-      "kind": "video",
-      "tags": [
-        "4K"
-      ]
-    },
-    {
-      "id": "kanade-music",
-      "title": "立华奏音乐版",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kanade-music.jpg",
-      "preview": "",
-      "download": "https://qfile.qq.com/q/1t7nGVMVoY",
-      "resolution": "1920x1080",
-      "size": 711285063,
-      "md5": "b11368cb8e2c9d9bd24b30b9745a7f28",
-      "kind": "video",
-      "tags": [
-        "1080p"
-      ]
-    },
-    {
-      "id": "eriyi",
-      "title": "上杉绘梨衣",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/eriyi.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/eriyi.mp4",
-      "resolution": "1920x1080",
-      "size": 61102006,
-      "md5": "35a2296d222f5b69c63a44e36d6280e5",
-      "kind": "video",
-      "tags": [
-        "1080p"
-      ]
-    },
-    {
-      "id": "genshin-ayaka-snow",
-      "title": "原神神里绫华·雪街",
-      "description": "",
-      "author": "",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-ayaka-snow.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-ayaka-snow.mp4",
-      "resolution": "3412x1440",
-      "size": 17006544,
-      "md5": "521f5fe087dd970ae3faa279c5d7fe59",
-      "kind": "video",
-      "tags": [
-        "2K"
-      ]
-    },
-    {
-      "id": "honkai3-2-0",
-      "title": "崩坏3 2.0壁纸",
-      "description": "",
-      "author": "",
-      "date": "2026-12-12",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-2-0.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/honkai3-2-0.mp4",
-      "resolution": "2200x1080",
-      "size": 34611906,
-      "md5": "26549e9c68711583aa335fbb5311c8bc",
-      "kind": "video",
-      "tags": [
-        "1080p"
-      ]
-    },
-    {
-      "id": "genshin-nilou",
-      "title": "原神妮露",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-nilou.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-nilou.mp4",
-      "resolution": "5746x2530",
-      "size": 8057584,
-      "md5": "3f46cf22fa8fe6615b0f97be8616f3e9",
+      "size": 23706706,
+      "md5": "fc3707c4aa41abcb254548413788b38c",
       "kind": "video",
       "tags": [
         "推荐",
         "4K"
-      ]
-    },
-    {
-      "id": "nikke-sakura",
-      "title": "Nikke Sakura",
-      "description": "",
-      "author": "次元电台",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/nikke-sakura.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/nikke-sakura.drweb",
-      "resolution": "自适应",
-      "size": 5419389,
-      "md5": "95571dbd572e5bef0261bc86b656fe0c",
-      "kind": "web",
-      "tags": [
-        "网页"
       ]
     },
     {
@@ -241,71 +37,105 @@
       ]
     },
     {
-      "id": "genshin-fuxuan",
-      "title": "崩铁符玄",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-fuxuan.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-fuxuan.mp4",
-      "resolution": "2560x1440",
-      "size": 30135898,
-      "md5": "c7e7f23e2b1563092f8a7dad1010f0d6",
-      "kind": "video",
-      "tags": [
-        "2K"
-      ]
-    },
-    {
-      "id": "murasame",
-      "title": "丛雨",
+      "id": "miku-player",
+      "title": "Miku player",
       "description": "",
       "author": "",
       "date": "2026-12-12",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/murasame.jpg",
-      "preview": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/previews/murasame.mp4",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/murasame.mp4",
-      "resolution": "2560x1440",
-      "size": 97197309,
-      "md5": "bce5b9b75feb7deec4b1be56462cdbf6",
-      "kind": "video",
-      "tags": [
-        "2K"
-      ]
-    },
-    {
-      "id": "genshin-yae",
-      "title": "原神八重神子",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-yae.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-player.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-yae.mp4",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/miku-player.mp4",
       "resolution": "1920x1080",
-      "size": 9170973,
-      "md5": "c19f82f4976ba679d3a4253aefb6b174",
+      "size": 5270923,
+      "md5": "1817a7bb97ff0726c3f675af2b5b8547",
       "kind": "video",
       "tags": [
         "1080p"
       ]
     },
     {
-      "id": "wuwa-hiyuki",
-      "title": "鸣潮绯雪",
+      "id": "lycoris-recoil",
+      "title": "Lycoris Recoil",
+      "description": "千束和泷奈的立牌会跟着晃。背景可以跟专辑颜色走，壁纸暂停时动画也会停。",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/lycoris-recoil.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/lycoris-recoil.drweb",
+      "resolution": "自适应",
+      "size": 205095,
+      "md5": "f25c64ed1539ab040c183fa0f290be81",
+      "kind": "web",
+      "tags": [
+        "网页"
+      ]
+    },
+    {
+      "id": "eriyi",
+      "title": "上杉绘梨衣",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-hiyuki.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/eriyi.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/wuwa-hiyuki.mp4",
-      "resolution": "3840x2160",
-      "size": 62573315,
-      "md5": "f560289e155478d6515f975c6de4b9a5",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/eriyi.mp4",
+      "resolution": "1920x1080",
+      "size": 61102006,
+      "md5": "35a2296d222f5b69c63a44e36d6280e5",
       "kind": "video",
       "tags": [
-        "4K"
+        "1080p"
+      ]
+    },
+    {
+      "id": "kongmen-cang-butterfly",
+      "title": "空门苍·蝶",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang-butterfly.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/kongmen-cang-butterfly.mp4",
+      "resolution": "1920x1080",
+      "size": 5948425,
+      "md5": "e730c004fa698113144a7e97293af10a",
+      "kind": "video",
+      "tags": [
+        "1080p"
+      ]
+    },
+    {
+      "id": "kanade-music",
+      "title": "立华奏音乐版",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kanade-music.jpg",
+      "preview": "",
+      "download": "https://qfile.qq.com/q/1t7nGVMVoY",
+      "resolution": "1920x1080",
+      "size": 711285063,
+      "md5": "b11368cb8e2c9d9bd24b30b9745a7f28",
+      "kind": "video",
+      "tags": [
+        "1080p"
+      ]
+    },
+    {
+      "id": "hsr-dawn",
+      "title": "崩坏：星穹铁道 在黎明升起时坠落",
+      "description": "",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/hsr-dawn.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/hsr-dawn.drweb",
+      "resolution": "自适应",
+      "size": 19698466,
+      "md5": "129beef794ec7a07d84aacc0690eeacc",
+      "kind": "web",
+      "tags": [
+        "网页"
       ]
     },
     {
@@ -326,54 +156,89 @@
       ]
     },
     {
-      "id": "genshin-chiori",
-      "title": "原神千织",
+      "id": "genshin-barbara",
+      "title": "原神芭芭拉",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-chiori.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-barbara.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-chiori.mp4",
-      "resolution": "3840x2160",
-      "size": 67432231,
-      "md5": "4c258f7f64191fffb2bd5560af0a6cb0",
+      "download": "https://qfile.qq.com/q/jP9G7Ta9qM",
+      "resolution": "2560x1440",
+      "size": 360772863,
+      "md5": "2f63b665e7cc97b40cf861f373a340b0",
       "kind": "video",
       "tags": [
+        "2K"
+      ]
+    },
+    {
+      "id": "miku-halloween",
+      "title": "初音与重音",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-halloween.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/miku-halloween.mp4",
+      "resolution": "3840x2880",
+      "size": 50633433,
+      "md5": "350f33b9fb19756aa9e0d54a420714e3",
+      "kind": "video",
+      "tags": [
+        "推荐",
         "4K"
       ]
     },
     {
-      "id": "zero-two",
-      "title": "02",
+      "id": "honkai3-2-0",
+      "title": "崩坏3 2.0壁纸",
       "description": "",
       "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/zero-two.jpg",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-2-0.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/zero-two.mp4",
-      "resolution": "3840x2160",
-      "size": 21161241,
-      "md5": "3dfa40f998c2757f62947aaa68b735ca",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/honkai3-2-0.mp4",
+      "resolution": "2200x1080",
+      "size": 34611906,
+      "md5": "26549e9c68711583aa335fbb5311c8bc",
       "kind": "video",
       "tags": [
-        "4K"
+        "1080p"
       ]
     },
     {
-      "id": "hsr-dawn",
-      "title": "崩坏：星穹铁道 在黎明升起时坠落",
+      "id": "hsr-robin",
+      "title": "崩坏：星穹铁道 知更鸟",
       "description": "",
-      "author": "次元电台",
+      "author": "",
       "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/hsr-dawn.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/hsr-robin.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/hsr-dawn.drweb",
-      "resolution": "自适应",
-      "size": 19698466,
-      "md5": "129beef794ec7a07d84aacc0690eeacc",
-      "kind": "web",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/hsr-robin.mp4",
+      "resolution": "3840x2160",
+      "size": 50710450,
+      "md5": "ff94758fa4083482e97e4ef4e965b4a7",
+      "kind": "video",
       "tags": [
-        "网页"
+        "4K"
+      ]
+    },
+    {
+      "id": "haibian-baiyu",
+      "title": "海边白羽",
+      "description": "",
+      "author": "",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/haibian-baiyu.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/haibian-baiyu.mp4",
+      "resolution": "3632x2560",
+      "size": 30247200,
+      "md5": "81360a39381d8b541f61632d90cd7f31",
+      "kind": "video",
+      "tags": [
+        "4K"
       ]
     },
     {
@@ -395,51 +260,68 @@
       ]
     },
     {
-      "id": "honkai3-9th",
-      "title": "崩坏3 九周年",
+      "id": "genshin-faruzan",
+      "title": "原神珐露珊",
       "description": "",
-      "author": "",
-      "date": "2026-12-12",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-9th.jpg",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-faruzan.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/honkai3-9th.mp4",
-      "resolution": "2200x1080",
-      "size": 28353976,
-      "md5": "1aab530b9f87769f240614fa3d54aed8",
-      "kind": "video",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/genshin-faruzan.drweb",
+      "resolution": "自适应",
+      "size": 5776401,
+      "md5": "145ff91057e4a46c10d72069d25e34fc",
+      "kind": "web",
       "tags": [
-        "1080p"
+        "网页"
       ]
     },
     {
-      "id": "kanade-tachibana",
-      "title": "立华奏",
+      "id": "genshin-yae",
+      "title": "原神八重神子",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kanade-tachibana.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-yae.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/kanade-tachibana.mp4",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-yae.mp4",
       "resolution": "1920x1080",
-      "size": 23140640,
-      "md5": "baf8ef8d1c6b0b481e8b817172187fa0",
+      "size": 9170973,
+      "md5": "c19f82f4976ba679d3a4253aefb6b174",
       "kind": "video",
       "tags": [
         "1080p"
       ]
     },
     {
-      "id": "genshin-chiori-showcase",
-      "title": "原神千织·展示",
+      "id": "wuwa-chisa",
+      "title": "鸣潮千咲",
       "description": "",
       "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-chiori-showcase.jpg",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-chisa.jpg",
       "preview": "",
-      "download": "https://qfile.qq.com/q/s7Hmwyqnp8",
+      "download": "https://qfile.qq.com/q/4WZXYoaYN2",
       "resolution": "3840x2160",
-      "size": 111287151,
-      "md5": "a9e5aad6ec7c106ec34b493d2428f6df",
+      "size": 199407074,
+      "md5": "60e686831b44b36d8667b6f536dc92ae",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "genshin-ayaka-canyon",
+      "title": "原神神里绫华·峡谷船景",
+      "description": "",
+      "author": "",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-ayaka-canyon.jpg",
+      "preview": "",
+      "download": "https://qfile.qq.com/q/oW6LXrRg6A",
+      "resolution": "7232x3100",
+      "size": 119663984,
+      "md5": "3e547da87e8da5bfed8315c628813bab",
       "kind": "video",
       "tags": [
         "4K"
@@ -464,37 +346,207 @@
       ]
     },
     {
-      "id": "kongmen-cang-butterfly",
-      "title": "空门苍·蝶",
+      "id": "murasame",
+      "title": "丛雨",
+      "description": "",
+      "author": "",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/murasame.jpg",
+      "preview": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/previews/murasame.mp4",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/murasame.mp4",
+      "resolution": "2560x1440",
+      "size": 97197309,
+      "md5": "bce5b9b75feb7deec4b1be56462cdbf6",
+      "kind": "video",
+      "tags": [
+        "2K"
+      ]
+    },
+    {
+      "id": "zero-two",
+      "title": "02",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang-butterfly.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/zero-two.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/kongmen-cang-butterfly.mp4",
-      "resolution": "1920x1080",
-      "size": 5948425,
-      "md5": "e730c004fa698113144a7e97293af10a",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/zero-two.mp4",
+      "resolution": "3840x2160",
+      "size": 21161241,
+      "md5": "3dfa40f998c2757f62947aaa68b735ca",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "genshin-chiori",
+      "title": "原神千织",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-chiori.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-chiori.mp4",
+      "resolution": "3840x2160",
+      "size": 67432231,
+      "md5": "4c258f7f64191fffb2bd5560af0a6cb0",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "genshin-ayaka-snow",
+      "title": "原神神里绫华·雪街",
+      "description": "",
+      "author": "",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-ayaka-snow.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-ayaka-snow.mp4",
+      "resolution": "3412x1440",
+      "size": 17006544,
+      "md5": "521f5fe087dd970ae3faa279c5d7fe59",
+      "kind": "video",
+      "tags": [
+        "2K"
+      ]
+    },
+    {
+      "id": "genshin-fuxuan",
+      "title": "崩铁符玄",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-fuxuan.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-fuxuan.mp4",
+      "resolution": "2560x1440",
+      "size": 30135898,
+      "md5": "c7e7f23e2b1563092f8a7dad1010f0d6",
+      "kind": "video",
+      "tags": [
+        "2K"
+      ]
+    },
+    {
+      "id": "genshin-nilou-burst",
+      "title": "原神妮露·元素爆发",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-nilou-burst.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-nilou-burst.mp4",
+      "resolution": "7460x3200",
+      "size": 95009015,
+      "md5": "c07d315b93626949fe1d7395a0f0e204",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "honkai3-9th",
+      "title": "崩坏3 九周年",
+      "description": "",
+      "author": "",
+      "date": "2026-12-12",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-9th.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/honkai3-9th.mp4",
+      "resolution": "2200x1080",
+      "size": 28353976,
+      "md5": "1aab530b9f87769f240614fa3d54aed8",
       "kind": "video",
       "tags": [
         "1080p"
       ]
     },
     {
-      "id": "kongmen-cang",
-      "title": "空门苍",
+      "id": "genshin-ayaka",
+      "title": "原神神里绫华",
+      "description": "",
+      "author": "",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-ayaka.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-ayaka.mp4",
+      "resolution": "3000x1688",
+      "size": 39075190,
+      "md5": "78256e3ea5fea92e1e68d8dbda8dafe2",
+      "kind": "video",
+      "tags": [
+        "2K"
+      ]
+    },
+    {
+      "id": "genshin-nilou",
+      "title": "原神妮露",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-nilou.jpg",
       "preview": "",
-      "download": "https://qfile.qq.com/q/cfgtjIp9Is",
-      "resolution": "3840x2160",
-      "size": 206477410,
-      "md5": "aaa2fb224ab7e0d5103e6405a9e5270c",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-nilou.mp4",
+      "resolution": "5746x2530",
+      "size": 8057584,
+      "md5": "3f46cf22fa8fe6615b0f97be8616f3e9",
       "kind": "video",
       "tags": [
         "推荐",
+        "4K"
+      ]
+    },
+    {
+      "id": "kanade-tachibana",
+      "title": "立华奏",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kanade-tachibana.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/kanade-tachibana.mp4",
+      "resolution": "1920x1080",
+      "size": 23140640,
+      "md5": "baf8ef8d1c6b0b481e8b817172187fa0",
+      "kind": "video",
+      "tags": [
+        "1080p"
+      ]
+    },
+    {
+      "id": "luotianyi-autumn",
+      "title": "洛天依唱片机·秋季",
+      "description": "",
+      "author": "",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/luotianyi-autumn.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/luotianyi-autumn.mp4",
+      "resolution": "3840x2160",
+      "size": 39732728,
+      "md5": "989247d479975ea2441b0e7682bf05d4",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "roxy",
+      "title": "洛琪希",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/roxy.jpg",
+      "preview": "",
+      "download": "https://qfile.qq.com/q/hE0qJ1Ku2I",
+      "resolution": "3840x2160",
+      "size": 195658341,
+      "md5": "53e8ce3fdf2ca99eb554939a5ad655d1",
+      "kind": "video",
+      "tags": [
         "4K"
       ]
     },
@@ -517,23 +569,6 @@
       ]
     },
     {
-      "id": "genshin-barbara",
-      "title": "原神芭芭拉",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-barbara.jpg",
-      "preview": "",
-      "download": "https://qfile.qq.com/q/jP9G7Ta9qM",
-      "resolution": "2560x1440",
-      "size": 360772863,
-      "md5": "2f63b665e7cc97b40cf861f373a340b0",
-      "kind": "video",
-      "tags": [
-        "2K"
-      ]
-    },
-    {
       "id": "youli-naixu-xinggui",
       "title": "友利奈绪星轨",
       "description": "",
@@ -551,73 +586,72 @@
       ]
     },
     {
-      "id": "miku-halloween",
-      "title": "初音与重音",
+      "id": "genshin-chiori-showcase",
+      "title": "原神千织·展示",
       "description": "",
       "author": "",
       "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-halloween.jpg",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-chiori-showcase.jpg",
       "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/miku-halloween.mp4",
-      "resolution": "3840x2880",
-      "size": 50633433,
-      "md5": "350f33b9fb19756aa9e0d54a420714e3",
-      "kind": "video",
-      "tags": [
-        "推荐",
-        "4K"
-      ]
-    },
-    {
-      "id": "genshin-ayaka",
-      "title": "原神神里绫华",
-      "description": "",
-      "author": "",
-      "date": "2026-12-24",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-ayaka.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/genshin-ayaka.mp4",
-      "resolution": "3000x1688",
-      "size": 39075190,
-      "md5": "78256e3ea5fea92e1e68d8dbda8dafe2",
-      "kind": "video",
-      "tags": [
-        "2K"
-      ]
-    },
-    {
-      "id": "haibian-baiyu",
-      "title": "海边白羽",
-      "description": "",
-      "author": "",
-      "date": "2026-12-12",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/haibian-baiyu.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/haibian-baiyu.mp4",
-      "resolution": "3632x2560",
-      "size": 30247200,
-      "md5": "81360a39381d8b541f61632d90cd7f31",
-      "kind": "video",
-      "tags": [
-        "4K"
-      ]
-    },
-    {
-      "id": "wuwa-jinhsi",
-      "title": "鸣潮今汐",
-      "description": "",
-      "author": "",
-      "date": "2026-12-23",
-      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-jinhsi.jpg",
-      "preview": "",
-      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/wuwa-jinhsi.mp4",
+      "download": "https://qfile.qq.com/q/s7Hmwyqnp8",
       "resolution": "3840x2160",
-      "size": 23706706,
-      "md5": "fc3707c4aa41abcb254548413788b38c",
+      "size": 111287151,
+      "md5": "a9e5aad6ec7c106ec34b493d2428f6df",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "wuwa-hiyuki",
+      "title": "鸣潮绯雪",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-hiyuki.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/videos/wuwa-hiyuki.mp4",
+      "resolution": "3840x2160",
+      "size": 62573315,
+      "md5": "f560289e155478d6515f975c6de4b9a5",
+      "kind": "video",
+      "tags": [
+        "4K"
+      ]
+    },
+    {
+      "id": "kongmen-cang",
+      "title": "空门苍",
+      "description": "",
+      "author": "",
+      "date": "2026-12-23",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang.jpg",
+      "preview": "",
+      "download": "https://qfile.qq.com/q/cfgtjIp9Is",
+      "resolution": "3840x2160",
+      "size": 206477410,
+      "md5": "aaa2fb224ab7e0d5103e6405a9e5270c",
       "kind": "video",
       "tags": [
         "推荐",
         "4K"
+      ]
+    },
+    {
+      "id": "nikke-sakura",
+      "title": "Nikke Sakura",
+      "description": "",
+      "author": "次元电台",
+      "date": "2026-12-24",
+      "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/nikke-sakura.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/web/nikke-sakura.drweb",
+      "resolution": "自适应",
+      "size": 5419389,
+      "md5": "95571dbd572e5bef0261bc86b656fe0c",
+      "kind": "web",
+      "tags": [
+        "网页"
       ]
     }
   ]
