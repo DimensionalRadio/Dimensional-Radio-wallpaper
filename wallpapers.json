@@ -3,7 +3,7 @@
     {
       "id": "kanade-music",
       "title": "立华奏音乐版",
-      "description": "立华奏 音乐版动态壁纸",
+      "description": "立华奏 音乐版",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kanade-music.jpg",
@@ -13,12 +13,14 @@
       "size": 711285063,
       "md5": "b11368cb8e2c9d9bd24b30b9745a7f28",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "genshin-barbara",
       "title": "原神芭芭拉",
-      "description": "原神芭芭拉 动态壁纸",
+      "description": "原神芭芭拉",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-barbara.jpg",
@@ -28,12 +30,14 @@
       "size": 360772863,
       "md5": "2f63b665e7cc97b40cf861f373a340b0",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "2K"]
+      "tags": [
+        "2K"
+      ]
     },
     {
       "id": "roxy",
       "title": "洛琪希",
-      "description": "洛琪希 动态壁纸",
+      "description": "洛琪希",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/roxy.jpg",
@@ -43,12 +47,14 @@
       "size": 195658341,
       "md5": "53e8ce3fdf2ca99eb554939a5ad655d1",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "atri",
       "title": "ATRI",
-      "description": "ATRI 动态壁纸",
+      "description": "ATRI",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/atri.jpg",
@@ -58,12 +64,15 @@
       "size": 155187982,
       "md5": "5926272197d1d2467a746ecb00a581f5",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "genshin-chiori-showcase",
       "title": "原神千织·展示",
-      "description": "原神千织 展示动态壁纸",
+      "description": "原神千织 展示",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-chiori-showcase.jpg",
@@ -73,12 +82,14 @@
       "size": 111287151,
       "md5": "a9e5aad6ec7c106ec34b493d2428f6df",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "zero-two",
       "title": "零二",
-      "description": "零二 动态壁纸",
+      "description": "零二",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/zero-two.jpg",
@@ -88,12 +99,14 @@
       "size": 21161241,
       "md5": "3dfa40f998c2757f62947aaa68b735ca",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "miku-halloween",
-      "title": "初音万圣节",
-      "description": "初音万圣节 动态壁纸",
+      "title": "初音与重音",
+      "description": "初音未来与重音テト 万圣节",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-halloween.jpg",
@@ -103,12 +116,15 @@
       "size": 50633433,
       "md5": "350f33b9fb19756aa9e0d54a420714e3",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "genshin-fuxuan",
       "title": "原神符玄",
-      "description": "原神符玄 动态壁纸",
+      "description": "原神符玄",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-fuxuan.jpg",
@@ -118,12 +134,14 @@
       "size": 30135898,
       "md5": "c7e7f23e2b1563092f8a7dad1010f0d6",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "2K"]
+      "tags": [
+        "2K"
+      ]
     },
     {
       "id": "wuwa-jinhsi",
       "title": "鸣潮今汐",
-      "description": "鸣潮今汐 动态壁纸",
+      "description": "鸣潮今汐",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-jinhsi.jpg",
@@ -133,12 +151,15 @@
       "size": 23706706,
       "md5": "fc3707c4aa41abcb254548413788b38c",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "miku-aniluoty",
       "title": "初音未来",
-      "description": "初音未来 动态壁纸",
+      "description": "初音未来",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-aniluoty.jpg",
@@ -148,12 +169,14 @@
       "size": 23666114,
       "md5": "811d899cfc0f03ff6db2517dfde52c83",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "2K"]
+      "tags": [
+        "2K"
+      ]
     },
     {
       "id": "chitanda-eru",
       "title": "千反田爱瑠",
-      "description": "千反田爱瑠 动态壁纸",
+      "description": "千反田爱瑠",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/chitanda-eru.jpg",
@@ -163,12 +186,15 @@
       "size": 44879969,
       "md5": "07e5e999166a8a2540a4d9072ac9ca4c",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "genshin-chiori",
       "title": "原神千织",
-      "description": "原神千织 动态壁纸",
+      "description": "原神千织",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-chiori.jpg",
@@ -178,12 +204,14 @@
       "size": 67432231,
       "md5": "4c258f7f64191fffb2bd5560af0a6cb0",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "genshin-yae",
       "title": "原神八重神子",
-      "description": "原神八重神子 动态壁纸",
+      "description": "原神八重神子",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-yae.jpg",
@@ -193,12 +221,14 @@
       "size": 9170973,
       "md5": "c19f82f4976ba679d3a4253aefb6b174",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "genshin-nilou-burst",
       "title": "原神妮露·元素爆发",
-      "description": "原神妮露 元素爆发动态壁纸",
+      "description": "原神妮露 元素爆发",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-nilou-burst.jpg",
@@ -208,12 +238,14 @@
       "size": 95009015,
       "md5": "c07d315b93626949fe1d7395a0f0e204",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "kongmen-cang-butterfly",
       "title": "空门苍·蝶",
-      "description": "空门苍 动态壁纸",
+      "description": "空门苍",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang-butterfly.jpg",
@@ -223,12 +255,14 @@
       "size": 5948425,
       "md5": "e730c004fa698113144a7e97293af10a",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "kanade-tachibana",
       "title": "立华奏",
-      "description": "立华奏 动态壁纸",
+      "description": "立华奏",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kanade-tachibana.jpg",
@@ -238,12 +272,14 @@
       "size": 23140640,
       "md5": "baf8ef8d1c6b0b481e8b817172187fa0",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "wuwa-hiyuki",
       "title": "鸣潮绯雪",
-      "description": "鸣潮绯雪 动态壁纸",
+      "description": "鸣潮绯雪",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/wuwa-hiyuki.jpg",
@@ -253,12 +289,14 @@
       "size": 62573315,
       "md5": "f560289e155478d6515f975c6de4b9a5",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "eriyi",
       "title": "上杉绘梨衣",
-      "description": "上杉绘梨衣 动态壁纸",
+      "description": "上杉绘梨衣",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/eriyi.jpg",
@@ -268,12 +306,14 @@
       "size": 61102006,
       "md5": "35a2296d222f5b69c63a44e36d6280e5",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "genshin-nilou",
       "title": "原神妮露",
-      "description": "原神妮露 动态壁纸",
+      "description": "原神妮露",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/genshin-nilou.jpg",
@@ -283,12 +323,15 @@
       "size": 8057584,
       "md5": "3f46cf22fa8fe6615b0f97be8616f3e9",
       "kind": "video",
-      "tags": ["4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "kongmen-cang",
       "title": "空门苍",
-      "description": "空门苍 4K 动态壁纸",
+      "description": "空门苍 4K",
       "author": "",
       "date": "2026-12-23",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/kongmen-cang.jpg",
@@ -298,12 +341,15 @@
       "size": 206477410,
       "md5": "aaa2fb224ab7e0d5103e6405a9e5270c",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "youli-naixu-xinggui",
       "title": "友利奈绪星轨",
-      "description": "友利奈绪 星轨动态壁纸",
+      "description": "友利奈绪 星轨",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/youli-naixu.jpg",
@@ -313,12 +359,14 @@
       "size": 407719814,
       "md5": "ce07defe20628a05188709140d58654b",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "miku-player",
       "title": "Miku player",
-      "description": "Miku player 动态壁纸",
+      "description": "Miku player",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/miku-player.jpg",
@@ -328,12 +376,14 @@
       "size": 5270923,
       "md5": "1817a7bb97ff0726c3f675af2b5b8547",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "elysia-4k",
       "title": "爱莉希雅",
-      "description": "爱莉希雅 4K 动态壁纸",
+      "description": "爱莉希雅 4K",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/elysia-4k.jpg",
@@ -343,12 +393,15 @@
       "size": 71656765,
       "md5": "53143ac83f8056c648e92bb02c4639d4",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "haibian-baiyu",
       "title": "海边白羽",
-      "description": "海边白羽 动态壁纸",
+      "description": "海边白羽",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/haibian-baiyu.jpg",
@@ -358,12 +411,14 @@
       "size": 30247200,
       "md5": "81360a39381d8b541f61632d90cd7f31",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "4K"
+      ]
     },
     {
       "id": "honkai3-2-0",
       "title": "崩坏3 2.0壁纸",
-      "description": "崩坏3 2.0 动态壁纸",
+      "description": "崩坏3 2.0",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-2-0.jpg",
@@ -373,12 +428,14 @@
       "size": 34611906,
       "md5": "26549e9c68711583aa335fbb5311c8bc",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "honkai3-9th",
       "title": "崩坏3 九周年",
-      "description": "崩坏3 九周年 动态壁纸",
+      "description": "崩坏3 九周年",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/honkai3-9th.jpg",
@@ -388,12 +445,14 @@
       "size": 28353976,
       "md5": "1aab530b9f87769f240614fa3d54aed8",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "1080p"]
+      "tags": [
+        "1080p"
+      ]
     },
     {
       "id": "chuzhou-xueyuan-dushi",
       "title": "昼夜交替的学园都市",
-      "description": "昼夜交替的学园都市 4K 动态壁纸",
+      "description": "昼夜交替的学园都市 4K",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/chuzhou-xueyuan-dushi.jpg",
@@ -403,12 +462,15 @@
       "size": 1126601940,
       "md5": "2c11adf557981a26ca5137e592654dab",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "4K"]
+      "tags": [
+        "推荐",
+        "4K"
+      ]
     },
     {
       "id": "murasame",
       "title": "丛雨",
-      "description": "丛雨 2K 动态壁纸",
+      "description": "丛雨 2K",
       "author": "",
       "date": "2026-12-12",
       "cover": "https://raw.githubusercontent.com/Gorden-86/Dimensional-Radio-wallpaper/main/covers/murasame.jpg",
@@ -418,7 +480,9 @@
       "size": 97197309,
       "md5": "bce5b9b75feb7deec4b1be56462cdbf6",
       "kind": "video",
-      "tags": ["推荐", "动态壁纸", "2K"]
+      "tags": [
+        "2K"
+      ]
     }
   ]
 }
