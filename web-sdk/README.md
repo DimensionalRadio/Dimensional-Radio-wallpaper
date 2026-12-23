@@ -2,9 +2,9 @@
 
 次元电台内置网页壁纸引擎，使用系统 WebView2 渲染，不需要额外运行环境。把 `index.html` 放到独立目录，或在壁纸中心导入 `.zip` / `.html`，即可作为桌面壁纸使用。
 
-宿主会在页面脚本运行前注入 `window.dradio`，提供属性双向同步、媒体与封面主色、音频频谱、暂停状态和外设灯光接口。新项目直接用 `window.dradio` 即可；导入的旧有 Wallpaper Engine 项目也会自动挂载兼容层。
+宿主会在页面脚本运行前注入 `window.dradio`，提供属性双向同步、媒体与封面主色、音频频谱、暂停状态、桌面鼠标交互和外设灯光接口。新项目直接用 `window.dradio` 即可；导入的旧有 Wallpaper Engine 项目也会自动挂载兼容层。
 
-> 本文档对应 `window.dradio` 1.3.0。
+> 本文档对应 `window.dradio` 1.4.0。
 
 ## 目录
 
@@ -56,24 +56,27 @@ web-sdk/
 
 | 成员 | 说明 |
 | --- | --- |
-| `version` | 桥接版本字符串，当前为 `1.3.0` |
+| `version` | 桥接版本字符串，当前为 `1.4.0` |
+| `PLAYBACK_STATE` | 播放状态常量：`STOPPED: 0`、`PLAYING: 1`、`PAUSED: 2`，与媒体快照里的 `playbackState` 对应 |
 | `isWallpaper()` | 固定返回 `true` |
 | `ready(callback)` | 等 DOM 解析完成后回调一次 |
 | `getGeneral()` | 返回 `{ fps: 30, language: 'zh-cn', isWallpaper: true }` |
 | `getProject()` | 读取 `project.json` 顶层元信息：`{ title, author, version, date, description }` |
-| `getProperties()` / `getProperty(key)` | 读取用户属性当前值 |
-| `setProperty(key, value)` / `setProperties(patch)` | 修改属性；本地立即生效并通知监听者，同时回写宿主持久化。只接受 `project.json` 里定义过的可编辑属性，返回是否生效 |
+| `getProperties()` / `getProperty(key)` | 读取用户属性当前值；`directory` 类型的值固定为空字符串，不暴露本机路径 |
+| `setProperty(key, value)` / `setProperties(patch)` | 修改属性；本地立即生效并通知监听者，同时回写宿主持久化。只接受 `project.json` 里定义过的可编辑属性（`directory` 只能由宿主面板选择），`file` 只接受资产库的 `https://dradio-assets.local/...` 媒体地址或空字符串，返回是否生效 |
 | `onProperties(callback)` | 属性变化时回调，注册后立即收到一次当前快照；返回取消函数 |
 | `getMedia()` | 读取当前媒体快照，不主动向宿主请求订阅 |
 | `getPosition()` | 读取毫秒级精准播放位置（秒，宿主时间轴 + 播放中自动线性外推） |
 | `onMedia(callback)` | 订阅媒体快照，首次调用会请求宿主推送媒体信息；返回取消函数 |
 | `getLyrics()` | 读取当前实时歌词与整首歌词行快照 |
 | `onLyrics(callback)` | 订阅实时歌词（含当前句、译文、罗马音、句内进度与整首 `lines` 时间轴）；返回取消函数 |
-| `onAudio(callback)` | 订阅 64 段频谱，33ms 一帧；返回取消函数 |
+| `onAudio(callback)` | 订阅音频频谱（128 项，左右声道各 64 项），33ms 一帧；返回取消函数 |
 | `getPaused()` | 当前是否暂停 |
 | `onPaused(callback)` | 暂停状态变化时回调，注册后立即收到当前状态；返回取消函数 |
+| `onError(callback)` | 订阅桥接错误 `{ code, message }`（通道超限、消息发送失败、脚本报错等）；返回取消函数 |
 | `playback` | 桌面双向播控：`playPause()` / `next()` / `previous()` / `seek(seconds)` |
 | `pickFile(options?)` | 弹出系统文件选择器导入自定义图片/视频背景，返回 `{ url, name, kind } \| null` |
+| `randomFile(propertyKey)` | 从 `directory` 属性指向的文件夹随机取一个图片/视频，导入资产库后返回 `{ url, name, kind } \| null` |
 | `lighting.isAvailable()` | 当前是否允许壁纸推灯效帧 |
 | `lighting.onAvailability(callback)` | 灯光可用状态变化时回调，注册后立即收到当前状态；返回取消函数 |
 | `lighting.setColor(color)` | 推一帧纯色 |
@@ -88,8 +91,11 @@ web-sdk/
   enabled: true,
   title: '曲名',
   artist: '歌手',
+  subTitle: '',          // 副标题，播放器提供时才有
   album: '专辑',
   albumArtist: '专辑歌手',
+  genres: '',            // 流派，逗号分隔，播放器提供时才有
+  contentType: '',       // 'music' | 'video' | 'image' | ''
   artwork: 'data:image/jpeg;base64,...', // 高清封面，可直接作为 img.src
   colors: {
     primary: '#5BA6FF',
@@ -98,7 +104,7 @@ web-sdk/
     text: '#FFFFFF',
     highContrast: '#DCEBFF'
   }, // 宿主已从专辑封面提取主色/次色/第三色及自适应文字色，直接读取即可，无需自行计算封面像素；无封面时为默认占位
-  playbackState: 1, // 0 停止，1 播放中，2 暂停
+  playbackState: 1, // 0 停止，1 播放中，2 暂停，可对照 dradio.PLAYBACK_STATE
   playing: true,
   canSeek: true,         // 当前播放器是否支持拖动/跳转进度
   canSeekBackward: true, // 当前播放器是否支持向回跳转（如 QQ 音乐部分版本不支持）
@@ -170,6 +176,49 @@ if (file) {
 
 宿主会把用户选中的文件复制到独立沙盒目录并映射到虚拟域名 `https://dradio-assets.local/`，天然支持大视频 Range 流式播放，也可直接交给 `project.json` 中 `type: "file"` 的属性持久化保存。
 
+### 目录属性与随机媒体 `dradio.randomFile()`
+
+`project.json` 里的 `directory` 属性由用户在设置面板选择文件夹，本机路径不会下发到页面。需要展示文件夹里的图片或视频时，按属性键向宿主要一个随机媒体文件：
+
+```js
+dradio.onProperties(() => {
+  dradio.randomFile('customDir').then((file) => {
+    if (!file) return; // 未选文件夹、目录不存在、没有媒体文件或请求超时
+    document.body.style.backgroundImage = `url("${file.url}")`;
+  });
+});
+
+setInterval(() => {
+  dradio.randomFile('customDir').then((file) => {
+    if (file) document.body.style.backgroundImage = `url("${file.url}")`;
+  });
+}, 10000);
+```
+
+- 返回值和 `pickFile` 相同：`{ url, name, kind }`，`url` 已是 `https://dradio-assets.local/...`；
+- 只接受 `directory` 属性，其他键返回 `null`；
+- 每次从文件夹里的图片/视频中随机挑一个，导入资产库后返回，最多等待 5 秒；
+- `onProperties` 触发该目录键时建议立刻重新取一张，用户换目录后能马上生效。
+
+### 桌面交互
+
+桌面壁纸窗口本身点击穿透，宿主会用低级鼠标钩子接住桌面上的操作，再按指针所在位置把标准 DOM 事件派发到页面：
+
+- `pointerdown` / `pointermove` / `pointerup` / `pointerleave`、`mousedown` / `mousemove` / `mouseup`、`click` / `dblclick`、`wheel` 都能正常监听；
+- `pointerId` 固定为 `1`，`pointerType` 为 `'mouse'`，`isPrimary` 为 `true`；`setPointerCapture` / `releasePointerCapture` 已做兼容；
+- 坐标是视口 CSS 像素，和 `document.elementFromPoint()` 一致；滚轮事件用 `deltaY`；
+- 不需要额外调接口，直接用 `addEventListener` 写交互即可。
+
+### 桥接错误 `dradio.onError()`
+
+宿主消息超过大小上限、发送失败，或页面脚本抛错时，宿主会回一条错误并经 `onError` 通知页面；错误对象是 `{ code, message }`，可以拿来做兜底提示或降级：
+
+```js
+dradio.onError((error) => {
+  console.warn('[dradio]', error.code, error.message);
+});
+```
+
 ### 用户属性与 `project.json`
 
 纯 HTML 没有属性定义，`setProperty` 不会生效。需要壁纸元信息、属性面板和宿主持久化时，在壁纸同目录放一份 `project.json`。
@@ -208,9 +257,11 @@ if (file) {
 
 通过 `dradio.getProperties()` / `dradio.onProperties()` 读取，通过 `dradio.setProperty(key, value)` / `dradio.setProperties(patch)` 回写——桌面内嵌设置面板与主程序「壁纸设置」抽屉共用同一份宿主存储，两边会保持实时一致。
 
-支持的可编辑类型为 `bool`、`slider`、`color`、`combo`、`textinput`、`file`；`directory` 只展示说明。
+支持的可编辑类型为 `bool`、`slider`、`color`、`combo`、`textinput`、`file`、`directory`。
 
 - `color` 属性的值格式是 `"r g b"`，三个 `0..1` 浮点数，例如 `"0.490 0.827 0.988"`。
+- `file` 属性保存的是资产库地址 `https://dradio-assets.local/<16 位指纹>.<媒体后缀>`，可直接用于 `img.src` 或 CSS `url()`；用 `pickFile()` 选文件后写回属性即可持久化。
+- `directory` 属性的值固定为空字符串，不暴露本机路径；选完文件夹后通过 `randomFile(属性键)` 取随机媒体。
 - 把自定义主色属性的键写成 `schemecolor`，宿主会把它同步为应用主题色；纯黑 `#000000` 视为未指定。
 
 ## 灯光接入
@@ -274,7 +325,20 @@ if (file) {
 
 ## 迁移兼容
 
-新项目一律建议使用 `window.dradio`（接口更精简，灯光一次覆盖所有已启用提供方）。如果目录里包含 `project.json`，宿主还会按需挂载 Wallpaper Engine 常用接口（媒体监听、音频监听、属性监听、`wpPlugins.led` 与 `window.cue`）作为旧项目迁移兼容；纯 HTML 项目无需关心这些接口。
+新项目一律建议使用 `window.dradio`（接口更精简，灯光一次覆盖所有已启用提供方）。如果目录里包含 `project.json`，宿主还会按需挂载 Wallpaper Engine 常用接口（媒体监听、音频监听、属性监听、目录随机媒体、`wpPlugins.led` 与 `window.cue`）作为旧项目迁移兼容；纯 HTML 项目无需关心这些接口。
+
+`window.dradio` 和 Wallpaper Engine 网页接口的对应关系：
+
+| Wallpaper Engine | 次元电台 `window.dradio` |
+| --- | --- |
+| `wallpaperPropertyListener` | `onProperties` / `setProperty` / `setProperties` |
+| `wallpaperRegisterMedia*Listener` | `onMedia`（统一快照） / `getPosition` |
+| `wallpaperRegisterAudioListener` | `onAudio` |
+| `wallpaperMediaIntegration` | `PLAYBACK_STATE` / 媒体快照里的 `playbackState` |
+| `wallpaperRequestRandomFileForProperty` | `randomFile(propertyKey)` |
+| `wallpaperPropertyListener.setPaused` | `onPaused` |
+| `wpPlugins.led` / `window.cue` | `lighting` |
+| 桌面鼠标 DOM 事件 | 直接使用标准 `pointer*` / `mouse*` / `wheel` 事件 |
 
 ## 注意事项
 

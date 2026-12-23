@@ -1,5 +1,5 @@
 /*
- * 次元电台网页壁纸 SDK（可选辅助脚本）
+ * 次元电台网页壁纸 SDK（可选辅助脚本，对应 window.dradio 1.4.0）
  * 宿主会在页面脚本运行前注入 window.dradio，这里只补充把画布推成灯效帧的便捷方法。
  * 用法：<script src="dradio.js"></script>，然后调用 Dradio.lighting.pushCanvas(canvas)。
  */

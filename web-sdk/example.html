@@ -55,6 +55,7 @@
       align-items: center;
       gap: 5vw;
       max-width: 86vw;
+      will-change: transform;
     }
 
     .cover {
@@ -185,6 +186,7 @@
   <script>
     (() => {
       const dradio = window.dradio;
+      const card = document.querySelector('.card');
       const title = document.getElementById('title');
       const artist = document.getElementById('artist');
       const coverBox = document.getElementById('coverBox');
@@ -315,6 +317,17 @@
         lightText.textContent = available ? '灯光已接管' : '灯光未接管';
         if (available) pushStaticLight();
       };
+
+      // 桌面鼠标事件由宿主转发成标准 pointer 事件，直接监听即可。
+      window.addEventListener('pointermove', (event) => {
+        const x = (event.clientX / window.innerWidth - 0.5) * 18;
+        const y = (event.clientY / window.innerHeight - 0.5) * 12;
+        card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0)`;
+      });
+      document.addEventListener('pointerout', (event) => {
+        if (!event.relatedTarget) card.style.transform = '';
+      });
+      dradio.onError((error) => console.warn('[dradio]', error.code, error.message));
 
       const renderMedia = (media) => {
         title.textContent = media.title || '等待播放';

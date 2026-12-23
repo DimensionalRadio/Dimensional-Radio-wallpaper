@@ -8,8 +8,11 @@ interface DradioMediaSnapshot {
   enabled: boolean;
   title: string;
   artist: string;
+  subTitle: string;
   album: string;
   albumArtist: string;
+  genres: string;
+  contentType: 'music' | 'video' | 'image' | '';
   artwork: string;
   colors: {
     primary: string;
@@ -70,6 +73,11 @@ interface DradioPickedFile {
   kind: 'image' | 'video';
 }
 
+interface DradioBridgeError {
+  code: string;
+  message: string;
+}
+
 interface DradioLighting {
   isAvailable(): boolean;
   onAvailability(callback: (available: boolean) => void): () => void;
@@ -87,6 +95,11 @@ interface DradioProjectInfo {
 
 interface DradioBridge {
   readonly version: string;
+  readonly PLAYBACK_STATE: {
+    readonly STOPPED: 0;
+    readonly PLAYING: 1;
+    readonly PAUSED: 2;
+  };
   isWallpaper(): boolean;
   ready(callback: () => void): void;
   getGeneral(): { fps: number; language: string; isWallpaper: boolean };
@@ -104,8 +117,10 @@ interface DradioBridge {
   onAudio(callback: (levels: number[]) => void): () => void;
   getPaused(): boolean;
   onPaused(callback: (paused: boolean) => void): () => void;
+  onError(callback: (error: DradioBridgeError) => void): () => void;
   readonly playback: DradioPlayback;
   pickFile(options?: { accept?: 'image' | 'video' | 'media' }): Promise<DradioPickedFile | null>;
+  randomFile(propertyKey: string): Promise<DradioPickedFile | null>;
   readonly lighting: DradioLighting;
 }
 
