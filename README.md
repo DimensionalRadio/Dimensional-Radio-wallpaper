@@ -1,6 +1,6 @@
 # Dimensional Radio Wallpaper Repository
 
-[次元电台（Dimensional Radio）](https://github.com/Gorden-86/DimensionalRadio) 的在线壁纸索引仓库。客户端「壁纸中心」通过本仓库的 `wallpapers.json` 拉取社区与精选壁纸清单。
+[次元电台（Dimensional Radio）](https://github.com/DimensionalRadio/DimensionalRadio) 的在线壁纸索引仓库。客户端「壁纸中心」通过本仓库的 `wallpapers.json` 拉取社区与精选壁纸清单。
 
 ## 制作网页壁纸
 
