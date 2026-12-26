@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "kotori-forest-daisy",
+      "title": "林间小雏菊·神户小鸟",
+      "description": "《Rewrite》神户小鸟，4K 120fps 无缝循环特供壁纸。",
+      "author": "次元电台",
+      "date": "2026-12-26",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/Dimensional-Radio-wallpaper/main/covers/kotori-forest-daisy.jpg",
+      "preview": "",
+      "download": "https://github.com/DimensionalRadio/Dimensional-Radio-wallpaper/releases/download/wallpaper-assets/kotori-forest-daisy.drvid",
+      "resolution": "3840x2160",
+      "size": 132568467,
+      "md5": "ed08ed52e3dae1ce2f1d1ce9cf3dfbaf",
+      "kind": "video",
+      "exclusive": true,
+      "aiGenerated": true,
+      "tags": [
+        "特供",
+        "推荐",
+        "4K"
+      ]
+    },
+    {
       "id": "wuwa-jinhsi",
       "title": "鸣潮今汐",
       "description": "",
