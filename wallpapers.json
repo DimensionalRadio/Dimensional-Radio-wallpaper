@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "tomori-nao-parallax",
+      "title": "友利奈绪 · 视差网页壁纸",
+      "description": "4K 分层动态网页壁纸，支持背景、草地与人物三层鼠标视差、原生字体时钟、绿色发光浮尘，以及天空分层星轨与随机流星。",
+      "author": "次元电台",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/Dimensional-Radio-wallpaper/main/covers/tomori-nao-parallax.jpg",
+      "preview": "",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/Dimensional-Radio-wallpaper/main/web/tomori-nao-parallax.drweb",
+      "resolution": "自适应",
+      "size": 13449295,
+      "md5": "5a440ba0969402ead510878f119b217d",
+      "kind": "web",
+      "tags": [
+        "推荐",
+        "网页",
+        "4K"
+      ]
+    },
+    {
       "id": "kotori-forest-daisy",
       "title": "林间小雏菊·神户小鸟",
       "description": "《Rewrite》神户小鸟，4K 120fps 无缝循环特供壁纸。",
