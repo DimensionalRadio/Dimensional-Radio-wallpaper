@@ -17,7 +17,8 @@
         "推荐",
         "网页",
         "4K"
-      ]
+      ],
+      "sha256": "77cd1f32cead6467bf2d749cdea55b0c12d57fc7abdb184ff7c552b5cd6fe5a5"
     },
     {
       "id": "kotori-forest-daisy",
@@ -38,7 +39,8 @@
         "特供",
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "d2cfb9acad2e8ab0a66b7366efadb30fd2295e86b0709fb2dc242c31ab01e1a0"
     },
     {
       "id": "wuwa-jinhsi",
@@ -56,7 +58,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "b081e8291624f2698213d45a1c078f04cddaf81bb1e65b1e16e43cd5be100279"
     },
     {
       "id": "chuzhou-xueyuan-dushi",
@@ -74,7 +77,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "4353d482389089bb7ccec7d8cc9cf1fdf1486f906811bf63cce59bc1647efc9b"
     },
     {
       "id": "miku-player",
@@ -91,7 +95,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "4022f7a30b9cba68a17e540040c16da4f812a6a2a71d2c3fa32b9297303d8efc"
     },
     {
       "id": "lycoris-recoil",
@@ -108,7 +113,8 @@
       "kind": "web",
       "tags": [
         "网页"
-      ]
+      ],
+      "sha256": "75de8b26f26d51ee19fbe1b6e51c15efd3e661e5fa859970e192d11e9f39fb40"
     },
     {
       "id": "eriyi",
@@ -125,7 +131,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "270027d32c2864ff4439aeb213773aae5db50a4579b3042249eea42ec9bfad24"
     },
     {
       "id": "kongmen-cang-butterfly",
@@ -142,7 +149,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "a93e455cc14d38d1157925abc4ed1864220f6156bf7d5a222a2d022416cb0f53"
     },
     {
       "id": "kanade-music",
@@ -159,7 +167,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "ebfc9382029320a96dfb30ef00bb3b57dd159bc1c8ae82305c5a37063e6932e8"
     },
     {
       "id": "hsr-dawn",
@@ -176,7 +185,8 @@
       "kind": "web",
       "tags": [
         "网页"
-      ]
+      ],
+      "sha256": "54cea1312d2cffe93b2c523593fb4a33a7560849e3a56140b878cabf4b06282d"
     },
     {
       "id": "miku-aniluoty",
@@ -193,7 +203,8 @@
       "kind": "video",
       "tags": [
         "2K"
-      ]
+      ],
+      "sha256": "996a845ed7902f5cf4cfd37d20f39e7f68e3f8b2797a4e7861591f7a9603e6a4"
     },
     {
       "id": "genshin-barbara",
@@ -210,7 +221,8 @@
       "kind": "video",
       "tags": [
         "2K"
-      ]
+      ],
+      "sha256": "a054c75bc560d4f15a534237889982b254dbeee68d67904cd6b5d6307dea5005"
     },
     {
       "id": "miku-halloween",
@@ -228,7 +240,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "cb39d9e9128d39238aca4623f65340d1e8f55769148a49af35806c3b635675fd"
     },
     {
       "id": "honkai3-2-0",
@@ -245,7 +258,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "8a1eaeec911f5265af04cb41aaa99204334cea867a25734cd5ca433efe44a6bb"
     },
     {
       "id": "hsr-robin",
@@ -262,7 +276,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "f366ed9a72ca7e5e21cb2ec7db2625c90690041755e02013ecdde49767c3ee92"
     },
     {
       "id": "haibian-baiyu",
@@ -279,7 +294,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "e48ff2d5d81e897560757b6265f35f4768c36c61105e44246b03876fb9860bde"
     },
     {
       "id": "chitanda-eru",
@@ -297,7 +313,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "2879a2604e892d6c71c60fb2a06076a942e2e11e1647bccaaa574acf480332ad"
     },
     {
       "id": "genshin-faruzan",
@@ -314,7 +331,8 @@
       "kind": "web",
       "tags": [
         "网页"
-      ]
+      ],
+      "sha256": "b35cbc076da4da5f03d0516b695a2302668c34e46b6b59ace3c440b511ac3003"
     },
     {
       "id": "genshin-yae",
@@ -331,7 +349,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "92a5467d19414f8e15c785af79ace0e26ed09bbfff66da4b13f9e9842d76e60d"
     },
     {
       "id": "wuwa-chisa",
@@ -348,7 +367,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "f9ea288c665ad814afeb23349a4a01f38f6f3f2fea7f2459b8644dfcd4c2338d"
     },
     {
       "id": "genshin-ayaka-canyon",
@@ -365,7 +385,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "b90797bf19183067b13e9d05386520e9ea05876f8e6972265a832ea77001c1e5"
     },
     {
       "id": "atri",
@@ -383,7 +404,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "15f1562278781f8edb6ba448b732bba3ac6cdd4a57548828196bb680f1073bd2"
     },
     {
       "id": "murasame",
@@ -400,7 +422,8 @@
       "kind": "video",
       "tags": [
         "2K"
-      ]
+      ],
+      "sha256": "fcbecfc683c7cccda0d742665d19e76ed77fab7c1550350f55ee380e24b6bf23"
     },
     {
       "id": "zero-two",
@@ -417,7 +440,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "03a0eb09cf517fb1326c6942e4da2b491a92350f5d0e695c8a1f8e8e9422903a"
     },
     {
       "id": "genshin-chiori",
@@ -434,7 +458,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "57ed146215ef9f82132f6d53cb6b25b09a20f3c5c4dcc51a27a65022ca8e9d28"
     },
     {
       "id": "genshin-ayaka-snow",
@@ -451,7 +476,8 @@
       "kind": "video",
       "tags": [
         "2K"
-      ]
+      ],
+      "sha256": "c5dfb4b71694e97ec9c9cf267ec1a01198123207073869c695a45499c61213c2"
     },
     {
       "id": "genshin-fuxuan",
@@ -468,7 +494,8 @@
       "kind": "video",
       "tags": [
         "2K"
-      ]
+      ],
+      "sha256": "7faeef71ded9461fdaf2adbdac22a7ad8554d3fa68ed1e8e2c8f9febf70fcd6b"
     },
     {
       "id": "genshin-nilou-burst",
@@ -485,7 +512,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "15c3cfe491679428606afa40211ae24939f0976ece000bf43a68f2f6eaf6fac7"
     },
     {
       "id": "honkai3-9th",
@@ -502,7 +530,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "dbc583c6a7533991043d7d97ff0d11cdc7ab197ece90c3cf0ae97dfeb144f018"
     },
     {
       "id": "genshin-ayaka",
@@ -519,7 +548,8 @@
       "kind": "video",
       "tags": [
         "2K"
-      ]
+      ],
+      "sha256": "c44c234b03f3efa43246ee8a818a0d439a524b484d5d63ad82e0edef65e938df"
     },
     {
       "id": "genshin-nilou",
@@ -537,7 +567,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "934e654cd63920940e62e988213a62c20f368f2b7b5b3e23035e177abc94d4a7"
     },
     {
       "id": "kanade-tachibana",
@@ -554,7 +585,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "4814f6a936b37fe45a092db3f95f8f0898d2bd6d2f7973efb253c2897d9a8227"
     },
     {
       "id": "luotianyi-autumn",
@@ -571,7 +603,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "491b2a885610c3261401d56ceafd13904370e2638cadb8d66873d3b8d738531c"
     },
     {
       "id": "roxy",
@@ -588,7 +621,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "5ae7945c401c8b193a87aea3d6f2899ebd87db816add02369e09cd20db049962"
     },
     {
       "id": "elysia-4k",
@@ -606,7 +640,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "ca7d0b4241b5fc6c1534ea3f907048262308455685fcf4a1dcc8539f107bdf13"
     },
     {
       "id": "youli-naixu-xinggui",
@@ -623,7 +658,8 @@
       "kind": "video",
       "tags": [
         "1080p"
-      ]
+      ],
+      "sha256": "b41415546de3e7c6978b2cb49aa9a18bba4678cde7950ea6c3e2c889987a4ebd"
     },
     {
       "id": "genshin-chiori-showcase",
@@ -640,7 +676,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "dee249319117e529c06982e0d7a477bfa3dd63d118725172193d9b66bf044e74"
     },
     {
       "id": "wuwa-hiyuki",
@@ -657,7 +694,8 @@
       "kind": "video",
       "tags": [
         "4K"
-      ]
+      ],
+      "sha256": "9b067140eb338d96d6d4f5d0232677f590493d9e529a205417c21a2dcebe23c4"
     },
     {
       "id": "kongmen-cang",
@@ -675,7 +713,8 @@
       "tags": [
         "推荐",
         "4K"
-      ]
+      ],
+      "sha256": "4a2e754d82e20e2c50205e4a7c7dabc9d244cc1e647316b5d9e2823c02c74d90"
     },
     {
       "id": "nikke-sakura",
@@ -692,7 +731,8 @@
       "kind": "web",
       "tags": [
         "网页"
-      ]
+      ],
+      "sha256": "f49815183d62fe84700f16053465fdfd1839671fefd900b46f67e8b2824263e2"
     }
   ]
 }
