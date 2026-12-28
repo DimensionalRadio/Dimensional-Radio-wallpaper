@@ -60,7 +60,7 @@ web-sdk/
 | `PLAYBACK_STATE` | 播放状态常量：`STOPPED: 0`、`PLAYING: 1`、`PAUSED: 2`，与媒体快照里的 `playbackState` 对应 |
 | `isWallpaper()` | 固定返回 `true` |
 | `ready(callback)` | 等 DOM 解析完成后回调一次 |
-| `getGeneral()` | 返回 `{ fps: 30, language: 'zh-cn', isWallpaper: true }` |
+| `getGeneral()` | 返回 `{ fps, language: 'zh-cn', isWallpaper: true }`（`fps` 随用户设置中的「网页壁纸帧率限制」变化，不限制时为显示器刷新率） |
 | `getProject()` | 读取 `project.json` 顶层元信息：`{ title, author, version, date, description }` |
 | `getProperties()` / `getProperty(key)` | 读取用户属性当前值；`directory` 类型的值固定为空字符串，不暴露本机路径 |
 | `setProperty(key, value)` / `setProperties(patch)` | 修改属性；本地立即生效并通知监听者，同时回写宿主持久化。只接受 `project.json` 里定义过的可编辑属性（`directory` 只能由宿主面板选择），`file` 只接受资产库的 `https://dradio-assets.local/...` 媒体地址或空字符串，返回是否生效 |
@@ -339,6 +339,14 @@ dradio.onError((error) => {
 | `wallpaperPropertyListener.setPaused` | `onPaused` |
 | `wpPlugins.led` / `window.cue` | `lighting` |
 | 桌面鼠标 DOM 事件 | 直接使用标准 `pointer*` / `mouse*` / `wheel` 事件 |
+
+## 帧率限制与节能
+
+用户可在「设置 → 壁纸 → 网页壁纸帧率限制」选择 **不限制 / 60 FPS / 30 FPS / 15 FPS**（默认不限制）。宿主会以零重载的方式实时生效：
+
+- 幂等包装 `window.requestAnimationFrame` 按目标 FPS 节流回调（同时兼容取消帧 `cancelAnimationFrame`）；
+- 对 Wallpaper Engine 网页项目同步派发 `window.wallpaperPropertyListener.applyGeneralProperties({ fps })`（不限制时传入当前显示器刷新率）；
+- 改档时立即热更新，不重载页面。纯 CSS 动画不受 `requestAnimationFrame` 节流影响，重动画建议统一驱动自 `requestAnimationFrame`。
 
 ## 注意事项
 
